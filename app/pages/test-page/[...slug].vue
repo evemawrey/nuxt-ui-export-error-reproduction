@@ -1,6 +1,6 @@
 <template>
   <div>
-    <UPageHero v-bind="page?.page_hero_properties" />
+    <UAlert v-bind="page?.page_hero_properties" />
   </div>
 </template>
 

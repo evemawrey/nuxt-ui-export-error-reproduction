@@ -13,7 +13,7 @@ export default defineContentConfig({
       source: "test_content/**",
       schema: z.object({
         page_hero_properties: property(z.object({})).inherit(
-          "@nuxt/ui/components/PageHero.vue",
+          "@nuxt/ui/components/Alert.vue",
         ),
       }),
     }),
